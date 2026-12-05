@@ -1,6 +1,7 @@
 # 퇴근 후 삐-처리 (After-Work Bleep)
 
 출근·퇴근 카운트다운을 보여주고, 퇴근하면 귀여운 순화 비속어를 뽑아 도감에 모으고 짤로 만드는 앱인토스(토스 인앱) 미니앱.
+2026-11-23 출시. 광고 없음 (2026-11-28 토스 정책 변경으로 뺌, D-16 폐기).
 
 ## 문서
 | 문서 | 내용 |
@@ -26,7 +27,7 @@ npm install
 npm run dev      # 개발 서버
 npm test         # node:test
 npm run build    # 빌드 (타입 검사 없음: JS 프로젝트)
-npm run qa       # QA T-01~T-12 자동 실행 (Playwright 브라우저 필요)
+npm run qa       # 빌드 + QA 자동 점검 (Playwright, 항목은 QA_CHECKLIST.md)
 ```
 
 ## 작업 규칙
